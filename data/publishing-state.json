@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-11-29T04:09:44.552Z",
-  "totalPublishedCount": 82,
+  "lastPublishedAt": "2026-11-30T04:43:46.271Z",
+  "totalPublishedCount": 83,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 4,
-  "lastCategory": "Developer Tools",
+  "categoryIndex": 5,
+  "lastCategory": "Workflow Automation",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -87,7 +87,8 @@
     "smartsheet-vs-stitch",
     "zoominfo-vs-netlify-1",
     "otter-ai-vs-attio-1",
-    "linear-vs-pipefy-1"
+    "linear-vs-pipefy-1",
+    "zapier-vs-segment"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -171,7 +172,8 @@
     "https://images.unsplash.com/photo-1507537297725-24a1c029d3ca?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1507146426996-ef05306b995a?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1121,6 +1123,18 @@
           "title": "Linear or Pipefy reddit? In-Depth Platform Breakdown",
           "path": "/comparisons/linear-vs-pipefy-1",
           "author": "Alex Rivera"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30T04:43:46.271Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "zapier-vs-segment",
+          "title": "Zapier vs Segment reddit Showdown: Daily Workflow",
+          "path": "/comparisons/zapier-vs-segment",
+          "author": "Maya Lin"
         }
       ]
     }
