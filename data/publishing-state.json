@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-03T22:29:01.663Z",
-  "totalPublishedCount": 86,
+  "lastPublishedAt": "2026-12-04T11:47:35.323Z",
+  "totalPublishedCount": 87,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 8,
-  "lastCategory": "Communication & Video",
+  "categoryIndex": 9,
+  "lastCategory": "Design & Creative",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -91,7 +91,8 @@
     "zapier-vs-segment",
     "taskade-vs-xero-2",
     "wave-vs-adobe-express",
-    "ringcentral-vs-datadog-2"
+    "ringcentral-vs-datadog-2",
+    "looka-vs-square"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -179,7 +180,8 @@
     "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1177,6 +1179,18 @@
           "title": "RingCentral vs Datadog reddit: Features, Pricing",
           "path": "/comparisons/ringcentral-vs-datadog-2",
           "author": "Alex Rivera"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04T11:47:35.323Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "looka-vs-square",
+          "title": "Looka or Square reddit? In-Depth Platform Breakdown",
+          "path": "/comparisons/looka-vs-square",
+          "author": "Maya Lin"
         }
       ]
     }
