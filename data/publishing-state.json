@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-06T04:29:40.666Z",
-  "totalPublishedCount": 89,
+  "lastPublishedAt": "2026-12-07T04:50:06.355Z",
+  "totalPublishedCount": 90,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 11,
-  "lastCategory": "HR & Payroll",
+  "categoryIndex": 12,
+  "lastCategory": "Marketing",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -94,7 +94,8 @@
     "ringcentral-vs-datadog-2",
     "looka-vs-square",
     "rudderstack-vs-apollo-1",
-    "peoplestrong-vs-gorgias-1"
+    "peoplestrong-vs-gorgias-1",
+    "hootsuite-vs-datadog-1"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -185,7 +186,8 @@
     "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1509395062183-67c5ad6faff9?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1219,6 +1221,18 @@
           "title": "PeopleStrong vs Gorgias reddit: Usability, Integratio",
           "path": "/comparisons/peoplestrong-vs-gorgias-1",
           "author": "Sarah Jenkins"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07T04:50:06.355Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "hootsuite-vs-datadog-1",
+          "title": "Hootsuite vs Datadog reddit Review: Feature Depth",
+          "path": "/comparisons/hootsuite-vs-datadog-1",
+          "author": "Alex Rivera"
         }
       ]
     }
