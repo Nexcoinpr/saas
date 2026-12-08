@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-07T04:50:06.355Z",
-  "totalPublishedCount": 90,
+  "lastPublishedAt": "2026-12-08T08:47:16.987Z",
+  "totalPublishedCount": 91,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 12,
-  "lastCategory": "Marketing",
+  "categoryIndex": 13,
+  "lastCategory": "Support & Success",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -95,7 +95,8 @@
     "looka-vs-square",
     "rudderstack-vs-apollo-1",
     "peoplestrong-vs-gorgias-1",
-    "hootsuite-vs-datadog-1"
+    "hootsuite-vs-datadog-1",
+    "best-customer-support-helpdesk-for-remote-companies"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -187,7 +188,8 @@
     "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1509395062183-67c5ad6faff9?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1509395062183-67c5ad6faff9?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1233,6 +1235,18 @@
           "title": "Hootsuite vs Datadog reddit Review: Feature Depth",
           "path": "/comparisons/hootsuite-vs-datadog-1",
           "author": "Alex Rivera"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08T08:47:16.987Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "best-customer-support-helpdesk-for-remote-companies",
+          "title": "best Customer Support Helpdesk for Remote Companies",
+          "path": "/reviews/best-customer-support-helpdesk-for-remote-companies",
+          "author": "Maya Lin"
         }
       ]
     }
