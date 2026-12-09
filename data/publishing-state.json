@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-08T08:47:16.987Z",
-  "totalPublishedCount": 91,
+  "lastPublishedAt": "2026-12-09T08:09:43.495Z",
+  "totalPublishedCount": 92,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 13,
-  "lastCategory": "Support & Success",
+  "categoryIndex": 14,
+  "lastCategory": "Commerce & Sales",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -96,7 +96,8 @@
     "rudderstack-vs-apollo-1",
     "peoplestrong-vs-gorgias-1",
     "hootsuite-vs-datadog-1",
-    "best-customer-support-helpdesk-for-remote-companies"
+    "best-customer-support-helpdesk-for-remote-companies",
+    "woocommerce-vs-bigcommerce-1"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -189,7 +190,8 @@
     "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1509395062183-67c5ad6faff9?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1247,6 +1249,18 @@
           "title": "best Customer Support Helpdesk for Remote Companies",
           "path": "/reviews/best-customer-support-helpdesk-for-remote-companies",
           "author": "Maya Lin"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09T08:09:43.495Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "woocommerce-vs-bigcommerce-1",
+          "title": "WooCommerce or BigCommerce reddit? In-Depth Platform",
+          "path": "/comparisons/woocommerce-vs-bigcommerce-1",
+          "author": "Liam Cooper"
         }
       ]
     }
