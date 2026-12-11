@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-10T11:44:50.813Z",
-  "totalPublishedCount": 93,
+  "lastPublishedAt": "2026-12-11T12:28:38.504Z",
+  "totalPublishedCount": 94,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 0,
-  "lastCategory": "IT & Security",
+  "categoryIndex": 1,
+  "lastCategory": "Project Management",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -98,7 +98,8 @@
     "hootsuite-vs-datadog-1",
     "best-customer-support-helpdesk-for-remote-companies",
     "woocommerce-vs-bigcommerce-1",
-    "free-vpn-software-software-for-sales-reps"
+    "free-vpn-software-software-for-sales-reps",
+    "smartsheet-vs-copper"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -193,7 +194,8 @@
     "https://images.unsplash.com/photo-1509395062183-67c5ad6faff9?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1275,6 +1277,18 @@
           "title": "free VPN Software software for Sales Reps Hands-On",
           "path": "/reviews/free-vpn-software-software-for-sales-reps",
           "author": "Sarah Jenkins"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11T12:28:38.504Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "smartsheet-vs-copper",
+          "title": "Smartsheet vs Copper reddit: Usability, Integration",
+          "path": "/comparisons/smartsheet-vs-copper",
+          "author": "Alex Rivera"
         }
       ]
     }
