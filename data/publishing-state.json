@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-15T17:14:10.071Z",
-  "totalPublishedCount": 98,
+  "lastPublishedAt": "2026-12-16T10:25:13.716Z",
+  "totalPublishedCount": 99,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 5,
-  "lastCategory": "Workflow Automation",
+  "categoryIndex": 6,
+  "lastCategory": "Productivity & Collaboration",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -103,7 +103,8 @@
     "salesloft-vs-miro",
     "otter-ai-vs-intercom-2",
     "jira-vs-fireflies-ai-2",
-    "workato-vs-census"
+    "workato-vs-census",
+    "airtable-vs-slack-1"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -203,7 +204,8 @@
     "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1345,6 +1347,18 @@
           "title": "Workato vs Census reddit Showdown: Daily Workflow",
           "path": "/comparisons/workato-vs-census",
           "author": "Alex Rivera"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16T10:25:13.716Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "airtable-vs-slack-1",
+          "title": "Airtable vs Slack reddit: Usability, Integration",
+          "path": "/comparisons/airtable-vs-slack-1",
+          "author": "Maya Lin"
         }
       ]
     }
