@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-16T10:25:13.716Z",
-  "totalPublishedCount": 99,
+  "lastPublishedAt": "2026-12-17T03:39:55.463Z",
+  "totalPublishedCount": 100,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 6,
-  "lastCategory": "Productivity & Collaboration",
+  "categoryIndex": 7,
+  "lastCategory": "Finance & Accounting",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -104,7 +104,8 @@
     "otter-ai-vs-intercom-2",
     "jira-vs-fireflies-ai-2",
     "workato-vs-census",
-    "airtable-vs-slack-1"
+    "airtable-vs-slack-1",
+    "bill-com-vs-mailchimp"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -205,7 +206,8 @@
     "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1359,6 +1361,18 @@
           "title": "Airtable vs Slack reddit: Usability, Integration",
           "path": "/comparisons/airtable-vs-slack-1",
           "author": "Maya Lin"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17T03:39:55.463Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "bill-com-vs-mailchimp",
+          "title": "Bill.com vs Mailchimp reddit Review: Feature Depth",
+          "path": "/comparisons/bill-com-vs-mailchimp",
+          "author": "Liam Cooper"
         }
       ]
     }
