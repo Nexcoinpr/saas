@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-19T02:50:33.137Z",
-  "totalPublishedCount": 102,
+  "lastPublishedAt": "2026-12-20T02:33:02.097Z",
+  "totalPublishedCount": 103,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 9,
-  "lastCategory": "Design & Creative",
+  "categoryIndex": 10,
+  "lastCategory": "Data Integration & ETL",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -107,7 +107,8 @@
     "airtable-vs-slack-1",
     "bill-com-vs-mailchimp",
     "descript-vs-visme-1",
-    "canva-vs-crisp"
+    "canva-vs-crisp",
+    "debezium-vs-close-2"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -211,7 +212,8 @@
     "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1401,6 +1403,18 @@
           "title": "Canva or Crisp reddit? In-Depth Platform Breakdown &",
           "path": "/comparisons/canva-vs-crisp",
           "author": "Alex Rivera"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20T02:33:02.097Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "debezium-vs-close-2",
+          "title": "Debezium vs Close reddit Showdown: Daily Workflow",
+          "path": "/comparisons/debezium-vs-close-2",
+          "author": "Maya Lin"
         }
       ]
     }

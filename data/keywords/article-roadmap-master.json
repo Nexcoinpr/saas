@@ -372405,7 +372405,8 @@
     "KeywordDifficulty_KD": 35,
     "Priority": "Tier 2 (High Potential)",
     "SuggestedSlug": "debezium-vs-close-2",
-    "Status": "pending"
+    "Status": "published",
+    "PublishedAt": "2026-12-20T02:33:01.886Z"
   },
   {
     "ArticleID": "ART-000446",
