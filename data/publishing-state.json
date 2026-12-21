@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-20T02:33:02.097Z",
-  "totalPublishedCount": 103,
+  "lastPublishedAt": "2026-12-21T02:51:25.940Z",
+  "totalPublishedCount": 104,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 10,
-  "lastCategory": "Data Integration & ETL",
+  "categoryIndex": 11,
+  "lastCategory": "HR & Payroll",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -108,7 +108,8 @@
     "bill-com-vs-mailchimp",
     "descript-vs-visme-1",
     "canva-vs-crisp",
-    "debezium-vs-close-2"
+    "debezium-vs-close-2",
+    "darwinbox-vs-brevo"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -213,7 +214,8 @@
     "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1415,6 +1417,18 @@
           "title": "Debezium vs Close reddit Showdown: Daily Workflow",
           "path": "/comparisons/debezium-vs-close-2",
           "author": "Maya Lin"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21T02:51:25.940Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "darwinbox-vs-brevo",
+          "title": "Darwinbox vs Brevo reddit: Usability, Integration",
+          "path": "/comparisons/darwinbox-vs-brevo",
+          "author": "Liam Cooper"
         }
       ]
     }
