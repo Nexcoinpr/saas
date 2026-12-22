@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-21T02:51:25.940Z",
-  "totalPublishedCount": 104,
+  "lastPublishedAt": "2026-12-22T04:33:43.399Z",
+  "totalPublishedCount": 105,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 11,
-  "lastCategory": "HR & Payroll",
+  "categoryIndex": 12,
+  "lastCategory": "Marketing",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -109,7 +109,8 @@
     "descript-vs-visme-1",
     "canva-vs-crisp",
     "debezium-vs-close-2",
-    "darwinbox-vs-brevo"
+    "darwinbox-vs-brevo",
+    "mailchimp-vs-postman-1"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -215,7 +216,8 @@
     "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1429,6 +1431,18 @@
           "title": "Darwinbox vs Brevo reddit: Usability, Integration",
           "path": "/comparisons/darwinbox-vs-brevo",
           "author": "Liam Cooper"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22T04:33:43.399Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "mailchimp-vs-postman-1",
+          "title": "Mailchimp vs Postman reddit Review: Feature Depth",
+          "path": "/comparisons/mailchimp-vs-postman-1",
+          "author": "Sarah Jenkins"
         }
       ]
     }
