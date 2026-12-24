@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-23T03:47:27.220Z",
-  "totalPublishedCount": 106,
+  "lastPublishedAt": "2026-12-24T03:51:05.387Z",
+  "totalPublishedCount": 107,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 13,
-  "lastCategory": "Support & Success",
+  "categoryIndex": 14,
+  "lastCategory": "Commerce & Sales",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -111,7 +111,8 @@
     "debezium-vs-close-2",
     "darwinbox-vs-brevo",
     "mailchimp-vs-postman-1",
-    "front-vs-netlify-1"
+    "front-vs-netlify-1",
+    "bigcommerce-review"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -219,7 +220,8 @@
     "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1457,6 +1459,18 @@
           "title": "Front vs Netlify reddit: Features, Pricing Tiers &",
           "path": "/comparisons/front-vs-netlify-1",
           "author": "Alex Rivera"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24T03:51:05.387Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "bigcommerce-review",
+          "title": "BigCommerce pros and cons Under the Microscope",
+          "path": "/reviews/bigcommerce-review",
+          "author": "Maya Lin"
         }
       ]
     }
