@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-26T03:33:00.855Z",
-  "totalPublishedCount": 109,
+  "lastPublishedAt": "2026-12-27T03:00:46.727Z",
+  "totalPublishedCount": 110,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 1,
-  "lastCategory": "Project Management",
+  "categoryIndex": 2,
+  "lastCategory": "CRM & Sales",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -114,7 +114,8 @@
     "front-vs-netlify-1",
     "bigcommerce-review",
     "free-vpn-software-software-for-manufacturing",
-    "monday-vs-smartsheet"
+    "monday-vs-smartsheet",
+    "salesforce-vs-brex-2"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -225,7 +226,8 @@
     "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1499,6 +1501,18 @@
           "title": "Monday vs Smartsheet reddit: Usability, Integration",
           "path": "/comparisons/monday-vs-smartsheet",
           "author": "Sarah Jenkins"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27T03:00:46.727Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "salesforce-vs-brex-2",
+          "title": "Salesforce vs Brex reddit Review: Feature Depth",
+          "path": "/comparisons/salesforce-vs-brex-2",
+          "author": "Alex Rivera"
         }
       ]
     }
