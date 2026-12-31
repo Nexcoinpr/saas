@@ -1,10 +1,10 @@
 {
-  "lastPublishedAt": "2026-12-30T03:53:32.589Z",
-  "totalPublishedCount": 113,
+  "lastPublishedAt": "2026-12-31T03:59:54.509Z",
+  "totalPublishedCount": 114,
   "dailyTarget": 1,
   "scheduleInterval": "every 24 hours (1 article/day)",
-  "categoryIndex": 5,
-  "lastCategory": "Workflow Automation",
+  "categoryIndex": 6,
+  "lastCategory": "Productivity & Collaboration",
   "publishedSlugs": [
     "remote-review",
     "vidyard-review",
@@ -118,7 +118,8 @@
     "salesforce-vs-brex-2",
     "elevenlabs-vs-apollo",
     "github-copilot-vs-bill-com",
-    "nintex-vs-ramp-1"
+    "nintex-vs-ramp-1",
+    "taskade-vs-segment"
   ],
   "usedImages": [
     "/images/articles/remote-review.jpg",
@@ -233,7 +234,8 @@
     "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?auto=format&fit=crop&w=1200&q=80",
     "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1200&q=80"
+    "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=1200&q=80"
   ],
   "history": [
     {
@@ -1555,6 +1557,18 @@
           "title": "Nintex vs Ramp reddit Showdown: Daily Workflow, True",
           "path": "/comparisons/nintex-vs-ramp-1",
           "author": "Sarah Jenkins"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31T03:59:54.509Z",
+      "count": 1,
+      "articles": [
+        {
+          "id": "taskade-vs-segment",
+          "title": "Taskade vs Segment reddit: Usability, Integration",
+          "path": "/comparisons/taskade-vs-segment",
+          "author": "Alex Rivera"
         }
       ]
     }
